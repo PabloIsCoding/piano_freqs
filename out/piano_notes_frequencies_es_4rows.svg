@@ -1,0 +1,275 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="856" height="1376" viewBox="0 0 856 1376">
+<rect width="100%" height="100%" fill="white"/>
+<text x="428.00" y="48.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="38" font-weight="bold" fill="black" >Notas y frecuencias del piano</text>
+<text x="428.00" y="78.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="18" font-weight="normal" fill="black" font-style="italic">Temperamento igual, La4 = 440 Hz</text>
+<rect x="184.00" y="126.00" width="488.00" height="240.00" rx="12" ry="12" fill="white" stroke="black" stroke-width="1.8"/>
+<rect x="194.00" y="136.00" width="52" height="220" fill="white" stroke="black" stroke-width="1"/>
+<text x="220.00" y="306.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="18" font-weight="normal" fill="black" >La0</text>
+<text x="220.00" y="334.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="13" font-weight="normal" fill="black" >27,5</text>
+<rect x="246.00" y="136.00" width="52" height="220" fill="white" stroke="black" stroke-width="1"/>
+<text x="272.00" y="306.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="18" font-weight="normal" fill="black" >Si0</text>
+<text x="272.00" y="334.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="13" font-weight="normal" fill="black" >30,9</text>
+<rect x="298.00" y="136.00" width="52" height="220" fill="white" stroke="black" stroke-width="1"/>
+<text x="324.00" y="306.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="18" font-weight="normal" fill="black" >Do1</text>
+<text x="324.00" y="334.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="13" font-weight="normal" fill="black" >32,7</text>
+<rect x="350.00" y="136.00" width="52" height="220" fill="white" stroke="black" stroke-width="1"/>
+<text x="376.00" y="306.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="18" font-weight="normal" fill="black" >Re1</text>
+<text x="376.00" y="334.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="13" font-weight="normal" fill="black" >36,7</text>
+<rect x="402.00" y="136.00" width="52" height="220" fill="white" stroke="black" stroke-width="1"/>
+<text x="428.00" y="306.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="18" font-weight="normal" fill="black" >Mi1</text>
+<text x="428.00" y="334.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="13" font-weight="normal" fill="black" >41,2</text>
+<rect x="454.00" y="136.00" width="52" height="220" fill="white" stroke="black" stroke-width="1"/>
+<text x="480.00" y="306.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="18" font-weight="normal" fill="black" >Fa1</text>
+<text x="480.00" y="334.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="13" font-weight="normal" fill="black" >43,7</text>
+<rect x="506.00" y="136.00" width="52" height="220" fill="white" stroke="black" stroke-width="1"/>
+<text x="532.00" y="306.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="18" font-weight="normal" fill="black" >Sol1</text>
+<text x="532.00" y="334.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="13" font-weight="normal" fill="black" >49,0</text>
+<rect x="558.00" y="136.00" width="52" height="220" fill="white" stroke="black" stroke-width="1"/>
+<text x="584.00" y="306.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="18" font-weight="normal" fill="black" >La1</text>
+<text x="584.00" y="334.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="13" font-weight="normal" fill="black" >55,0</text>
+<rect x="610.00" y="136.00" width="52" height="220" fill="white" stroke="black" stroke-width="1"/>
+<text x="636.00" y="306.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="18" font-weight="normal" fill="black" >Si1</text>
+<text x="636.00" y="334.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="13" font-weight="normal" fill="black" >61,7</text>
+<rect x="230.00" y="136.00" width="32" height="132" rx="2" ry="2" fill="#111" stroke="#000" stroke-width="1"/>
+<text x="246.00" y="170.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="9" font-weight="bold" fill="white"><tspan x="246.00" dy="0">La#0</tspan><tspan x="246.00" dy="14">Sib0</tspan></text>
+<text x="246.00" y="228.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="10" font-weight="normal" fill="white" >29,1</text>
+<rect x="334.00" y="136.00" width="32" height="132" rx="2" ry="2" fill="#111" stroke="#000" stroke-width="1"/>
+<text x="350.00" y="170.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="9" font-weight="bold" fill="white"><tspan x="350.00" dy="0">Do#1</tspan><tspan x="350.00" dy="14">Reb1</tspan></text>
+<text x="350.00" y="228.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="10" font-weight="normal" fill="white" >34,6</text>
+<rect x="386.00" y="136.00" width="32" height="132" rx="2" ry="2" fill="#111" stroke="#000" stroke-width="1"/>
+<text x="402.00" y="170.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="9" font-weight="bold" fill="white"><tspan x="402.00" dy="0">Re#1</tspan><tspan x="402.00" dy="14">Mib1</tspan></text>
+<text x="402.00" y="228.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="10" font-weight="normal" fill="white" >38,9</text>
+<rect x="490.00" y="136.00" width="32" height="132" rx="2" ry="2" fill="#111" stroke="#000" stroke-width="1"/>
+<text x="506.00" y="170.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="9" font-weight="bold" fill="white"><tspan x="506.00" dy="0">Fa#1</tspan><tspan x="506.00" dy="14">Solb1</tspan></text>
+<text x="506.00" y="228.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="10" font-weight="normal" fill="white" >46,2</text>
+<rect x="542.00" y="136.00" width="32" height="132" rx="2" ry="2" fill="#111" stroke="#000" stroke-width="1"/>
+<text x="558.00" y="170.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="9" font-weight="bold" fill="white"><tspan x="558.00" dy="0">Sol#1</tspan><tspan x="558.00" dy="14">Lab1</tspan></text>
+<text x="558.00" y="228.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="10" font-weight="normal" fill="white" >51,9</text>
+<rect x="594.00" y="136.00" width="32" height="132" rx="2" ry="2" fill="#111" stroke="#000" stroke-width="1"/>
+<text x="610.00" y="170.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="9" font-weight="bold" fill="white"><tspan x="610.00" dy="0">La#1</tspan><tspan x="610.00" dy="14">Sib1</tspan></text>
+<text x="610.00" y="228.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="10" font-weight="normal" fill="white" >58,3</text>
+<rect x="54.00" y="408.00" width="748.00" height="240.00" rx="12" ry="12" fill="white" stroke="black" stroke-width="1.8"/>
+<rect x="64.00" y="418.00" width="52" height="220" fill="white" stroke="black" stroke-width="1"/>
+<text x="90.00" y="588.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="18" font-weight="normal" fill="black" >Do2</text>
+<text x="90.00" y="616.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="13" font-weight="normal" fill="black" >65,4</text>
+<rect x="116.00" y="418.00" width="52" height="220" fill="white" stroke="black" stroke-width="1"/>
+<text x="142.00" y="588.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="18" font-weight="normal" fill="black" >Re2</text>
+<text x="142.00" y="616.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="13" font-weight="normal" fill="black" >73,4</text>
+<rect x="168.00" y="418.00" width="52" height="220" fill="white" stroke="black" stroke-width="1"/>
+<text x="194.00" y="588.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="18" font-weight="normal" fill="black" >Mi2</text>
+<text x="194.00" y="616.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="13" font-weight="normal" fill="black" >82,4</text>
+<rect x="220.00" y="418.00" width="52" height="220" fill="white" stroke="black" stroke-width="1"/>
+<text x="246.00" y="588.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="18" font-weight="normal" fill="black" >Fa2</text>
+<text x="246.00" y="616.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="13" font-weight="normal" fill="black" >87,3</text>
+<rect x="272.00" y="418.00" width="52" height="220" fill="white" stroke="black" stroke-width="1"/>
+<text x="298.00" y="588.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="18" font-weight="normal" fill="black" >Sol2</text>
+<text x="298.00" y="616.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="13" font-weight="normal" fill="black" >98,0</text>
+<rect x="324.00" y="418.00" width="52" height="220" fill="white" stroke="black" stroke-width="1"/>
+<text x="350.00" y="588.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="18" font-weight="normal" fill="black" >La2</text>
+<text x="350.00" y="616.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="13" font-weight="normal" fill="black" >110,0</text>
+<rect x="376.00" y="418.00" width="52" height="220" fill="white" stroke="black" stroke-width="1"/>
+<text x="402.00" y="588.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="18" font-weight="normal" fill="black" >Si2</text>
+<text x="402.00" y="616.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="13" font-weight="normal" fill="black" >123,5</text>
+<rect x="428.00" y="418.00" width="52" height="220" fill="white" stroke="black" stroke-width="1"/>
+<text x="454.00" y="588.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="18" font-weight="normal" fill="black" >Do3</text>
+<text x="454.00" y="616.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="13" font-weight="normal" fill="black" >130,8</text>
+<rect x="480.00" y="418.00" width="52" height="220" fill="white" stroke="black" stroke-width="1"/>
+<text x="506.00" y="588.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="18" font-weight="normal" fill="black" >Re3</text>
+<text x="506.00" y="616.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="13" font-weight="normal" fill="black" >146,8</text>
+<rect x="532.00" y="418.00" width="52" height="220" fill="white" stroke="black" stroke-width="1"/>
+<text x="558.00" y="588.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="18" font-weight="normal" fill="black" >Mi3</text>
+<text x="558.00" y="616.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="13" font-weight="normal" fill="black" >164,8</text>
+<rect x="584.00" y="418.00" width="52" height="220" fill="white" stroke="black" stroke-width="1"/>
+<text x="610.00" y="588.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="18" font-weight="normal" fill="black" >Fa3</text>
+<text x="610.00" y="616.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="13" font-weight="normal" fill="black" >174,6</text>
+<rect x="636.00" y="418.00" width="52" height="220" fill="white" stroke="black" stroke-width="1"/>
+<text x="662.00" y="588.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="18" font-weight="normal" fill="black" >Sol3</text>
+<text x="662.00" y="616.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="13" font-weight="normal" fill="black" >196,0</text>
+<rect x="688.00" y="418.00" width="52" height="220" fill="white" stroke="black" stroke-width="1"/>
+<text x="714.00" y="588.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="18" font-weight="normal" fill="black" >La3</text>
+<text x="714.00" y="616.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="13" font-weight="normal" fill="black" >220,0</text>
+<rect x="740.00" y="418.00" width="52" height="220" fill="white" stroke="black" stroke-width="1"/>
+<text x="766.00" y="588.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="18" font-weight="normal" fill="black" >Si3</text>
+<text x="766.00" y="616.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="13" font-weight="normal" fill="black" >246,9</text>
+<rect x="100.00" y="418.00" width="32" height="132" rx="2" ry="2" fill="#111" stroke="#000" stroke-width="1"/>
+<text x="116.00" y="452.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="9" font-weight="bold" fill="white"><tspan x="116.00" dy="0">Do#2</tspan><tspan x="116.00" dy="14">Reb2</tspan></text>
+<text x="116.00" y="510.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="10" font-weight="normal" fill="white" >69,3</text>
+<rect x="152.00" y="418.00" width="32" height="132" rx="2" ry="2" fill="#111" stroke="#000" stroke-width="1"/>
+<text x="168.00" y="452.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="9" font-weight="bold" fill="white"><tspan x="168.00" dy="0">Re#2</tspan><tspan x="168.00" dy="14">Mib2</tspan></text>
+<text x="168.00" y="510.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="10" font-weight="normal" fill="white" >77,8</text>
+<rect x="256.00" y="418.00" width="32" height="132" rx="2" ry="2" fill="#111" stroke="#000" stroke-width="1"/>
+<text x="272.00" y="452.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="9" font-weight="bold" fill="white"><tspan x="272.00" dy="0">Fa#2</tspan><tspan x="272.00" dy="14">Solb2</tspan></text>
+<text x="272.00" y="510.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="10" font-weight="normal" fill="white" >92,5</text>
+<rect x="308.00" y="418.00" width="32" height="132" rx="2" ry="2" fill="#111" stroke="#000" stroke-width="1"/>
+<text x="324.00" y="452.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="9" font-weight="bold" fill="white"><tspan x="324.00" dy="0">Sol#2</tspan><tspan x="324.00" dy="14">Lab2</tspan></text>
+<text x="324.00" y="510.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="10" font-weight="normal" fill="white" >103,8</text>
+<rect x="360.00" y="418.00" width="32" height="132" rx="2" ry="2" fill="#111" stroke="#000" stroke-width="1"/>
+<text x="376.00" y="452.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="9" font-weight="bold" fill="white"><tspan x="376.00" dy="0">La#2</tspan><tspan x="376.00" dy="14">Sib2</tspan></text>
+<text x="376.00" y="510.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="10" font-weight="normal" fill="white" >116,5</text>
+<rect x="464.00" y="418.00" width="32" height="132" rx="2" ry="2" fill="#111" stroke="#000" stroke-width="1"/>
+<text x="480.00" y="452.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="9" font-weight="bold" fill="white"><tspan x="480.00" dy="0">Do#3</tspan><tspan x="480.00" dy="14">Reb3</tspan></text>
+<text x="480.00" y="510.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="10" font-weight="normal" fill="white" >138,6</text>
+<rect x="516.00" y="418.00" width="32" height="132" rx="2" ry="2" fill="#111" stroke="#000" stroke-width="1"/>
+<text x="532.00" y="452.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="9" font-weight="bold" fill="white"><tspan x="532.00" dy="0">Re#3</tspan><tspan x="532.00" dy="14">Mib3</tspan></text>
+<text x="532.00" y="510.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="10" font-weight="normal" fill="white" >155,6</text>
+<rect x="620.00" y="418.00" width="32" height="132" rx="2" ry="2" fill="#111" stroke="#000" stroke-width="1"/>
+<text x="636.00" y="452.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="9" font-weight="bold" fill="white"><tspan x="636.00" dy="0">Fa#3</tspan><tspan x="636.00" dy="14">Solb3</tspan></text>
+<text x="636.00" y="510.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="10" font-weight="normal" fill="white" >185,0</text>
+<rect x="672.00" y="418.00" width="32" height="132" rx="2" ry="2" fill="#111" stroke="#000" stroke-width="1"/>
+<text x="688.00" y="452.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="9" font-weight="bold" fill="white"><tspan x="688.00" dy="0">Sol#3</tspan><tspan x="688.00" dy="14">Lab3</tspan></text>
+<text x="688.00" y="510.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="10" font-weight="normal" fill="white" >207,7</text>
+<rect x="724.00" y="418.00" width="32" height="132" rx="2" ry="2" fill="#111" stroke="#000" stroke-width="1"/>
+<text x="740.00" y="452.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="9" font-weight="bold" fill="white"><tspan x="740.00" dy="0">La#3</tspan><tspan x="740.00" dy="14">Sib3</tspan></text>
+<text x="740.00" y="510.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="10" font-weight="normal" fill="white" >233,1</text>
+<rect x="54.00" y="690.00" width="748.00" height="240.00" rx="12" ry="12" fill="white" stroke="black" stroke-width="1.8"/>
+<rect x="64.00" y="700.00" width="52" height="220" fill="white" stroke="black" stroke-width="1"/>
+<text x="90.00" y="870.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="18" font-weight="normal" fill="black" >Do4</text>
+<text x="90.00" y="898.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="13" font-weight="normal" fill="black" >261,6</text>
+<rect x="116.00" y="700.00" width="52" height="220" fill="white" stroke="black" stroke-width="1"/>
+<text x="142.00" y="870.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="18" font-weight="normal" fill="black" >Re4</text>
+<text x="142.00" y="898.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="13" font-weight="normal" fill="black" >293,7</text>
+<rect x="168.00" y="700.00" width="52" height="220" fill="white" stroke="black" stroke-width="1"/>
+<text x="194.00" y="870.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="18" font-weight="normal" fill="black" >Mi4</text>
+<text x="194.00" y="898.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="13" font-weight="normal" fill="black" >329,6</text>
+<rect x="220.00" y="700.00" width="52" height="220" fill="white" stroke="black" stroke-width="1"/>
+<text x="246.00" y="870.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="18" font-weight="normal" fill="black" >Fa4</text>
+<text x="246.00" y="898.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="13" font-weight="normal" fill="black" >349,2</text>
+<rect x="272.00" y="700.00" width="52" height="220" fill="white" stroke="black" stroke-width="1"/>
+<text x="298.00" y="870.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="18" font-weight="normal" fill="black" >Sol4</text>
+<text x="298.00" y="898.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="13" font-weight="normal" fill="black" >392,0</text>
+<rect x="324.00" y="700.00" width="52" height="220" fill="white" stroke="black" stroke-width="1"/>
+<text x="350.00" y="870.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="18" font-weight="normal" fill="black" >La4</text>
+<text x="350.00" y="898.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="13" font-weight="normal" fill="black" >440,0</text>
+<rect x="376.00" y="700.00" width="52" height="220" fill="white" stroke="black" stroke-width="1"/>
+<text x="402.00" y="870.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="18" font-weight="normal" fill="black" >Si4</text>
+<text x="402.00" y="898.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="13" font-weight="normal" fill="black" >493,9</text>
+<rect x="428.00" y="700.00" width="52" height="220" fill="white" stroke="black" stroke-width="1"/>
+<text x="454.00" y="870.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="18" font-weight="normal" fill="black" >Do5</text>
+<text x="454.00" y="898.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="13" font-weight="normal" fill="black" >523,3</text>
+<rect x="480.00" y="700.00" width="52" height="220" fill="white" stroke="black" stroke-width="1"/>
+<text x="506.00" y="870.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="18" font-weight="normal" fill="black" >Re5</text>
+<text x="506.00" y="898.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="13" font-weight="normal" fill="black" >587,3</text>
+<rect x="532.00" y="700.00" width="52" height="220" fill="white" stroke="black" stroke-width="1"/>
+<text x="558.00" y="870.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="18" font-weight="normal" fill="black" >Mi5</text>
+<text x="558.00" y="898.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="13" font-weight="normal" fill="black" >659,3</text>
+<rect x="584.00" y="700.00" width="52" height="220" fill="white" stroke="black" stroke-width="1"/>
+<text x="610.00" y="870.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="18" font-weight="normal" fill="black" >Fa5</text>
+<text x="610.00" y="898.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="13" font-weight="normal" fill="black" >698,5</text>
+<rect x="636.00" y="700.00" width="52" height="220" fill="white" stroke="black" stroke-width="1"/>
+<text x="662.00" y="870.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="18" font-weight="normal" fill="black" >Sol5</text>
+<text x="662.00" y="898.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="13" font-weight="normal" fill="black" >784,0</text>
+<rect x="688.00" y="700.00" width="52" height="220" fill="white" stroke="black" stroke-width="1"/>
+<text x="714.00" y="870.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="18" font-weight="normal" fill="black" >La5</text>
+<text x="714.00" y="898.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="13" font-weight="normal" fill="black" >880,0</text>
+<rect x="740.00" y="700.00" width="52" height="220" fill="white" stroke="black" stroke-width="1"/>
+<text x="766.00" y="870.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="18" font-weight="normal" fill="black" >Si5</text>
+<text x="766.00" y="898.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="13" font-weight="normal" fill="black" >987,8</text>
+<rect x="100.00" y="700.00" width="32" height="132" rx="2" ry="2" fill="#111" stroke="#000" stroke-width="1"/>
+<text x="116.00" y="734.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="9" font-weight="bold" fill="white"><tspan x="116.00" dy="0">Do#4</tspan><tspan x="116.00" dy="14">Reb4</tspan></text>
+<text x="116.00" y="792.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="10" font-weight="normal" fill="white" >277,2</text>
+<rect x="152.00" y="700.00" width="32" height="132" rx="2" ry="2" fill="#111" stroke="#000" stroke-width="1"/>
+<text x="168.00" y="734.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="9" font-weight="bold" fill="white"><tspan x="168.00" dy="0">Re#4</tspan><tspan x="168.00" dy="14">Mib4</tspan></text>
+<text x="168.00" y="792.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="10" font-weight="normal" fill="white" >311,1</text>
+<rect x="256.00" y="700.00" width="32" height="132" rx="2" ry="2" fill="#111" stroke="#000" stroke-width="1"/>
+<text x="272.00" y="734.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="9" font-weight="bold" fill="white"><tspan x="272.00" dy="0">Fa#4</tspan><tspan x="272.00" dy="14">Solb4</tspan></text>
+<text x="272.00" y="792.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="10" font-weight="normal" fill="white" >370,0</text>
+<rect x="308.00" y="700.00" width="32" height="132" rx="2" ry="2" fill="#111" stroke="#000" stroke-width="1"/>
+<text x="324.00" y="734.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="9" font-weight="bold" fill="white"><tspan x="324.00" dy="0">Sol#4</tspan><tspan x="324.00" dy="14">Lab4</tspan></text>
+<text x="324.00" y="792.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="10" font-weight="normal" fill="white" >415,3</text>
+<rect x="360.00" y="700.00" width="32" height="132" rx="2" ry="2" fill="#111" stroke="#000" stroke-width="1"/>
+<text x="376.00" y="734.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="9" font-weight="bold" fill="white"><tspan x="376.00" dy="0">La#4</tspan><tspan x="376.00" dy="14">Sib4</tspan></text>
+<text x="376.00" y="792.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="10" font-weight="normal" fill="white" >466,2</text>
+<rect x="464.00" y="700.00" width="32" height="132" rx="2" ry="2" fill="#111" stroke="#000" stroke-width="1"/>
+<text x="480.00" y="734.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="9" font-weight="bold" fill="white"><tspan x="480.00" dy="0">Do#5</tspan><tspan x="480.00" dy="14">Reb5</tspan></text>
+<text x="480.00" y="792.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="10" font-weight="normal" fill="white" >554,4</text>
+<rect x="516.00" y="700.00" width="32" height="132" rx="2" ry="2" fill="#111" stroke="#000" stroke-width="1"/>
+<text x="532.00" y="734.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="9" font-weight="bold" fill="white"><tspan x="532.00" dy="0">Re#5</tspan><tspan x="532.00" dy="14">Mib5</tspan></text>
+<text x="532.00" y="792.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="10" font-weight="normal" fill="white" >622,3</text>
+<rect x="620.00" y="700.00" width="32" height="132" rx="2" ry="2" fill="#111" stroke="#000" stroke-width="1"/>
+<text x="636.00" y="734.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="9" font-weight="bold" fill="white"><tspan x="636.00" dy="0">Fa#5</tspan><tspan x="636.00" dy="14">Solb5</tspan></text>
+<text x="636.00" y="792.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="10" font-weight="normal" fill="white" >740,0</text>
+<rect x="672.00" y="700.00" width="32" height="132" rx="2" ry="2" fill="#111" stroke="#000" stroke-width="1"/>
+<text x="688.00" y="734.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="9" font-weight="bold" fill="white"><tspan x="688.00" dy="0">Sol#5</tspan><tspan x="688.00" dy="14">Lab5</tspan></text>
+<text x="688.00" y="792.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="10" font-weight="normal" fill="white" >830,6</text>
+<rect x="724.00" y="700.00" width="32" height="132" rx="2" ry="2" fill="#111" stroke="#000" stroke-width="1"/>
+<text x="740.00" y="734.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="9" font-weight="bold" fill="white"><tspan x="740.00" dy="0">La#5</tspan><tspan x="740.00" dy="14">Sib5</tspan></text>
+<text x="740.00" y="792.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="10" font-weight="normal" fill="white" >932,3</text>
+<rect x="28.00" y="972.00" width="800.00" height="240.00" rx="12" ry="12" fill="white" stroke="black" stroke-width="1.8"/>
+<rect x="38.00" y="982.00" width="52" height="220" fill="white" stroke="black" stroke-width="1"/>
+<text x="64.00" y="1152.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="18" font-weight="normal" fill="black" >Do6</text>
+<text x="64.00" y="1180.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="13" font-weight="normal" fill="black" >1047</text>
+<rect x="90.00" y="982.00" width="52" height="220" fill="white" stroke="black" stroke-width="1"/>
+<text x="116.00" y="1152.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="18" font-weight="normal" fill="black" >Re6</text>
+<text x="116.00" y="1180.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="13" font-weight="normal" fill="black" >1175</text>
+<rect x="142.00" y="982.00" width="52" height="220" fill="white" stroke="black" stroke-width="1"/>
+<text x="168.00" y="1152.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="18" font-weight="normal" fill="black" >Mi6</text>
+<text x="168.00" y="1180.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="13" font-weight="normal" fill="black" >1319</text>
+<rect x="194.00" y="982.00" width="52" height="220" fill="white" stroke="black" stroke-width="1"/>
+<text x="220.00" y="1152.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="18" font-weight="normal" fill="black" >Fa6</text>
+<text x="220.00" y="1180.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="13" font-weight="normal" fill="black" >1397</text>
+<rect x="246.00" y="982.00" width="52" height="220" fill="white" stroke="black" stroke-width="1"/>
+<text x="272.00" y="1152.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="18" font-weight="normal" fill="black" >Sol6</text>
+<text x="272.00" y="1180.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="13" font-weight="normal" fill="black" >1568</text>
+<rect x="298.00" y="982.00" width="52" height="220" fill="white" stroke="black" stroke-width="1"/>
+<text x="324.00" y="1152.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="18" font-weight="normal" fill="black" >La6</text>
+<text x="324.00" y="1180.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="13" font-weight="normal" fill="black" >1760</text>
+<rect x="350.00" y="982.00" width="52" height="220" fill="white" stroke="black" stroke-width="1"/>
+<text x="376.00" y="1152.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="18" font-weight="normal" fill="black" >Si6</text>
+<text x="376.00" y="1180.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="13" font-weight="normal" fill="black" >1976</text>
+<rect x="402.00" y="982.00" width="52" height="220" fill="white" stroke="black" stroke-width="1"/>
+<text x="428.00" y="1152.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="18" font-weight="normal" fill="black" >Do7</text>
+<text x="428.00" y="1180.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="13" font-weight="normal" fill="black" >2093</text>
+<rect x="454.00" y="982.00" width="52" height="220" fill="white" stroke="black" stroke-width="1"/>
+<text x="480.00" y="1152.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="18" font-weight="normal" fill="black" >Re7</text>
+<text x="480.00" y="1180.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="13" font-weight="normal" fill="black" >2349</text>
+<rect x="506.00" y="982.00" width="52" height="220" fill="white" stroke="black" stroke-width="1"/>
+<text x="532.00" y="1152.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="18" font-weight="normal" fill="black" >Mi7</text>
+<text x="532.00" y="1180.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="13" font-weight="normal" fill="black" >2637</text>
+<rect x="558.00" y="982.00" width="52" height="220" fill="white" stroke="black" stroke-width="1"/>
+<text x="584.00" y="1152.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="18" font-weight="normal" fill="black" >Fa7</text>
+<text x="584.00" y="1180.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="13" font-weight="normal" fill="black" >2794</text>
+<rect x="610.00" y="982.00" width="52" height="220" fill="white" stroke="black" stroke-width="1"/>
+<text x="636.00" y="1152.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="18" font-weight="normal" fill="black" >Sol7</text>
+<text x="636.00" y="1180.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="13" font-weight="normal" fill="black" >3136</text>
+<rect x="662.00" y="982.00" width="52" height="220" fill="white" stroke="black" stroke-width="1"/>
+<text x="688.00" y="1152.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="18" font-weight="normal" fill="black" >La7</text>
+<text x="688.00" y="1180.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="13" font-weight="normal" fill="black" >3520</text>
+<rect x="714.00" y="982.00" width="52" height="220" fill="white" stroke="black" stroke-width="1"/>
+<text x="740.00" y="1152.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="18" font-weight="normal" fill="black" >Si7</text>
+<text x="740.00" y="1180.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="13" font-weight="normal" fill="black" >3951</text>
+<rect x="766.00" y="982.00" width="52" height="220" fill="white" stroke="black" stroke-width="1"/>
+<text x="792.00" y="1152.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="18" font-weight="normal" fill="black" >Do8</text>
+<text x="792.00" y="1180.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="13" font-weight="normal" fill="black" >4186</text>
+<rect x="74.00" y="982.00" width="32" height="132" rx="2" ry="2" fill="#111" stroke="#000" stroke-width="1"/>
+<text x="90.00" y="1016.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="9" font-weight="bold" fill="white"><tspan x="90.00" dy="0">Do#6</tspan><tspan x="90.00" dy="14">Reb6</tspan></text>
+<text x="90.00" y="1074.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="10" font-weight="normal" fill="white" >1109</text>
+<rect x="126.00" y="982.00" width="32" height="132" rx="2" ry="2" fill="#111" stroke="#000" stroke-width="1"/>
+<text x="142.00" y="1016.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="9" font-weight="bold" fill="white"><tspan x="142.00" dy="0">Re#6</tspan><tspan x="142.00" dy="14">Mib6</tspan></text>
+<text x="142.00" y="1074.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="10" font-weight="normal" fill="white" >1245</text>
+<rect x="230.00" y="982.00" width="32" height="132" rx="2" ry="2" fill="#111" stroke="#000" stroke-width="1"/>
+<text x="246.00" y="1016.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="9" font-weight="bold" fill="white"><tspan x="246.00" dy="0">Fa#6</tspan><tspan x="246.00" dy="14">Solb6</tspan></text>
+<text x="246.00" y="1074.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="10" font-weight="normal" fill="white" >1480</text>
+<rect x="282.00" y="982.00" width="32" height="132" rx="2" ry="2" fill="#111" stroke="#000" stroke-width="1"/>
+<text x="298.00" y="1016.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="9" font-weight="bold" fill="white"><tspan x="298.00" dy="0">Sol#6</tspan><tspan x="298.00" dy="14">Lab6</tspan></text>
+<text x="298.00" y="1074.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="10" font-weight="normal" fill="white" >1661</text>
+<rect x="334.00" y="982.00" width="32" height="132" rx="2" ry="2" fill="#111" stroke="#000" stroke-width="1"/>
+<text x="350.00" y="1016.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="9" font-weight="bold" fill="white"><tspan x="350.00" dy="0">La#6</tspan><tspan x="350.00" dy="14">Sib6</tspan></text>
+<text x="350.00" y="1074.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="10" font-weight="normal" fill="white" >1865</text>
+<rect x="438.00" y="982.00" width="32" height="132" rx="2" ry="2" fill="#111" stroke="#000" stroke-width="1"/>
+<text x="454.00" y="1016.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="9" font-weight="bold" fill="white"><tspan x="454.00" dy="0">Do#7</tspan><tspan x="454.00" dy="14">Reb7</tspan></text>
+<text x="454.00" y="1074.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="10" font-weight="normal" fill="white" >2217</text>
+<rect x="490.00" y="982.00" width="32" height="132" rx="2" ry="2" fill="#111" stroke="#000" stroke-width="1"/>
+<text x="506.00" y="1016.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="9" font-weight="bold" fill="white"><tspan x="506.00" dy="0">Re#7</tspan><tspan x="506.00" dy="14">Mib7</tspan></text>
+<text x="506.00" y="1074.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="10" font-weight="normal" fill="white" >2489</text>
+<rect x="594.00" y="982.00" width="32" height="132" rx="2" ry="2" fill="#111" stroke="#000" stroke-width="1"/>
+<text x="610.00" y="1016.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="9" font-weight="bold" fill="white"><tspan x="610.00" dy="0">Fa#7</tspan><tspan x="610.00" dy="14">Solb7</tspan></text>
+<text x="610.00" y="1074.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="10" font-weight="normal" fill="white" >2960</text>
+<rect x="646.00" y="982.00" width="32" height="132" rx="2" ry="2" fill="#111" stroke="#000" stroke-width="1"/>
+<text x="662.00" y="1016.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="9" font-weight="bold" fill="white"><tspan x="662.00" dy="0">Sol#7</tspan><tspan x="662.00" dy="14">Lab7</tspan></text>
+<text x="662.00" y="1074.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="10" font-weight="normal" fill="white" >3322</text>
+<rect x="698.00" y="982.00" width="32" height="132" rx="2" ry="2" fill="#111" stroke="#000" stroke-width="1"/>
+<text x="714.00" y="1016.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="9" font-weight="bold" fill="white"><tspan x="714.00" dy="0">La#7</tspan><tspan x="714.00" dy="14">Sib7</tspan></text>
+<text x="714.00" y="1074.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="10" font-weight="normal" fill="white" >3729</text>
+<rect x="68.00" y="1236.00" width="720.00" height="88" rx="10" ry="10" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="428.00" y="1261.00" text-anchor="middle" font-family="DejaVu Serif, Noto Serif, serif" font-size="15" font-weight="normal" fill="black"><tspan x="428.00" dy="0">Las frecuencias están expresadas en hercios (Hz).</tspan><tspan x="428.00" dy="22">El temperamento igual divide cada octava en 12 semitonos iguales.</tspan><tspan x="428.00" dy="22">Cada semitono multiplica la frecuencia por 2^(1/12) ≈ 1,05946.</tspan></text>
+</svg>
